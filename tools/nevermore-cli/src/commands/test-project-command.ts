@@ -142,7 +142,7 @@ export class TestProjectCommand<T> implements CommandModule<T, TestProjectArgs> 
     });
 
     OutputHelper.info("Running tests...");
-    await runCommandAsync(args, "run-in-roblox", ["--place", "testBuild.rbxl", "--script", "run-tests.luau"], {
+    await runCommandAsync(args, "run-in-roblox", ["--place", "testBuild.rbxl", "--script", "run-tests.luau", "--port", "43828"], {
       cwd: buildDir,
     });
   };
